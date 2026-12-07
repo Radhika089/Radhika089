@@ -95,32 +95,6 @@ Software Engineer
 ---
 
 # 🚀 Featured Projects
-
-## 🍽️ HB POS — Restaurant Management & Point of Sale
-
-A production-ready restaurant management platform built with **Laravel & MySQL** to streamline restaurant operations from order placement to billing and inventory.
-
-**Highlights**
-
-* 🍔 Point of Sale (POS)
-* 📦 Inventory Management
-* 🪑 Table Management
-* 👨‍🍳 Kitchen Display System (KDS)
-* 🧾 Billing & Invoice Generation
-* 👥 Customer Management
-* 🔐 Authentication & Role Management
-* 📊 Sales Reporting
-
-**Tech Stack**
-
-Laravel • PHP • MySQL • Bootstrap • JavaScript
-
-🌐 **Live Demo:** https://hbpos.hbiscloud.in/
-
-📂 **Repository:** *Private*
-
----
-
 ## 💳 VaultPay
 
 A fintech-inspired digital wallet backend focused on secure money transfers, transaction integrity, and scalable backend architecture.
